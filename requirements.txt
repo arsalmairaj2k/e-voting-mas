@@ -1,0 +1,34 @@
+# Core Framework
+crewai
+crewai-tools
+
+# Google AI Studio
+google-generativeai
+
+# Firebase
+firebase-admin
+
+# Email Services
+sendgrid
+
+# Web Framework
+fastapi
+uvicorn
+python-multipart
+
+# Data Processing
+pandas
+numpy
+
+# Visualization
+matplotlib
+plotly
+
+# Utilities
+python-dotenv
+pydantic
+requests
+
+# Development
+pytest
+black
